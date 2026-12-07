@@ -1,0 +1,294 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "nzcYh",
+          "x": 0,
+          "y": 0,
+          "name": "Profile Card",
+          "width": 360,
+          "fill": "$card",
+          "cornerRadius": "$radius-lg",
+          "stroke": "$border",
+          "strokeWidth": 1,
+          "strokeAlignment": "inner",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "YHUSH",
+              "name": "Identity",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "O91fuL",
+                  "name": "Avatar",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "$muted",
+                  "cornerRadius": 28,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vK6Wy",
+                      "name": "Avatar Initials",
+                      "fill": "$foreground",
+                      "content": "AM",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 22,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o9CXK",
+                  "name": "Name Block",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iW0p8",
+                      "name": "Name",
+                      "fill": "$foreground",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Alex Morgan",
+                      "lineHeight": 1.2,
+                      "fontFamily": "$font-heading",
+                      "fontSize": 24,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "azGQw",
+                      "name": "Role",
+                      "fill": "$muted-foreground",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Agentic Engineering 3.0, module 5",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GugbR",
+              "name": "Message Button",
+              "width": "fill_container",
+              "height": 40,
+              "fill": "$primary",
+              "cornerRadius": "$radius-md",
+              "gap": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "e8gk4P",
+                  "name": "Message Icon",
+                  "width": 16,
+                  "height": 16,
+                  "icon": "message-circle",
+                  "library": "lucide",
+                  "fill": "$primary-foreground"
+                },
+                {
+                  "type": "text",
+                  "id": "tYkPR",
+                  "name": "Message Label",
+                  "fill": "$primary-foreground",
+                  "content": "Message",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "background": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FCFCFC",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#121212",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#171717",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#E2E8F0",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "card": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FCFCFC",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#171717",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#138358",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#006239",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "primary-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F3FDF8",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#DDE8E3",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "muted": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#EDEDED",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#1F1F1F",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "muted-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#202020",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#A2A2A2",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "border": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DFDFDF",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#292929",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Newsreader"
+    },
+    "font-sans": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "radius-lg": {
+      "type": "number",
+      "value": 8
+    },
+    "radius-md": {
+      "type": "number",
+      "value": 6
+    }
+  },
+  "fileToken": "c3e925e8-63ac-4933-8edb-31a2a3d81c1d"
+}
